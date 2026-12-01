@@ -91,6 +91,12 @@ function About() {
             <li className="news-item">
               <span className="news-date">11/2026</span>
               <span className="news-text">
+                <a href="https://www.tableau.com/research" target="_blank" rel="noreferrer">Tableau Research</a> is looking for PhD students to apply for our <a href="https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Summer-2027-Intern---Tableau-Research_JR363252-1" target="_blank" rel="noreferrer">Summer 2027 Internship</a>!
+              </span>
+            </li>
+            <li className="news-item">
+              <span className="news-date">11/2026</span>
+              <span className="news-text">
                 <a href="https://ieeevis.org/year/2026/info/program/papers_list/" target="_blank" rel="noreferrer">IEEE VIS 2026</a> in Boston, MA to present <a href="https://www.tableau.com/research/publications/lexara-rf" target="_blank" rel="noreferrer"><i>Lexara-RF: Reference-Free Metrics for Evaluating Conversational Visual Analytics Agents</i></a>
               </span>
             </li>
