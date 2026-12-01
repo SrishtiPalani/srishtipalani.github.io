@@ -2,14 +2,18 @@ import React from "react";
 import "../publications/publications.css";
 import "./impact.css";
 import { Row, Col } from "antd";
-import { LinkOutlined, PlayCircleOutlined } from "@ant-design/icons";
+import { LinkOutlined, PlayCircleOutlined, GithubOutlined, ReadOutlined } from "@ant-design/icons";
 
 import chatgptPluginImg from "../../../assets/tableau-chatgpt-plugin.png";
+import tableauMark from "../../../assets/tableau-mark.png";
 import lexaraKeynoteImg from "../../../assets/lexara-keynote.jpg";
+import evalToolLogo from "../../../assets/tableau-ai-model-evaluation-tool.png";
 
 const linkIcons = {
   link: <LinkOutlined />,
   video: <PlayCircleOutlined />,
+  github: <GithubOutlined />,
+  blog: <ReadOutlined />,
 };
 
 const impact = [
@@ -21,6 +25,7 @@ const impact = [
     image: chatgptPluginImg,
     imageAlt:
       "Tableau prompt suggestions in ChatGPT, such as \"Show me the Commission Model dashboard\"",
+    logo: tableauMark,
     links: [
       {
         label: "Dreamforce 2025 Keynote",
@@ -36,13 +41,39 @@ const impact = [
   },
   {
     id: "tableau-agent-eval",
-    product: "AI Model Evaluation Tool for Tableau Agent",
-    description:
-      "Lexara, a research framework for evaluating conversational analytics, became this tool. Announced at Tableau Conference 2026.",
+    product: "Tableau AI Model Evaluation Tool",
+    description: (
+      <>
+        An open-source tool for testing the model behind a Tableau site&#8217;s
+        AI features. It runs test suites with known-good answers against
+        Tableau Agent in Authoring, Prep, and Dashboards, then scores the
+        responses. Built on{" "}
+        <a
+          href="https://www.tableau.com/research/publications/lexara-user-centered-toolkit-evaluating-large-language-models-conversational"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Lexara
+        </a>
+        , my research on evaluating LLMs for conversational visual analytics.
+        Announced at Tableau Conference 2026.
+      </>
+    ),
     image: lexaraKeynoteImg,
     imageAlt:
       "Introducing Lexara on stage at Tableau Conference 2026",
+    logo: evalToolLogo,
     links: [
+      {
+        label: "GitHub",
+        type: "github",
+        url: "https://github.com/tableau/Tableau-AI-Model-Evaluation-Tool",
+      },
+      {
+        label: "Blog",
+        type: "blog",
+        url: "https://www.tableau.com/blog/tabelau-research-evaluating-llm-conversational-analytics",
+      },
       {
         label: "Tableau Conference 2026",
         type: "video",
@@ -81,7 +112,12 @@ function Impact() {
                   </div>
                 </a>
               )}
-              <h3 className="pub-card-title">{item.product}</h3>
+              <h3 className="pub-card-title">
+                {item.logo && (
+                  <img src={item.logo} alt="" className="impact-title-logo" />
+                )}
+                {item.product}
+              </h3>
               <p className="impact-description">{item.description}</p>
               <div className="pub-card-links">
                 {item.links.map((link) => (

@@ -1,7 +1,7 @@
 import React from "react";
 import "./publications.css";
 import { Row, Col } from "antd";
-import { LinkOutlined, FilePdfOutlined, RocketOutlined } from "@ant-design/icons";
+import { LinkOutlined, FilePdfOutlined, RocketOutlined, ReadOutlined } from "@ant-design/icons";
 
 import lexaraImg from "../../../assets/lexara.png";
 import lexaraRfImg from "../../../assets/lexara-rf-chart.png";
@@ -12,6 +12,7 @@ const linkIcons = {
   Project: <LinkOutlined />,
   PDF: <FilePdfOutlined />,
   Prototype: <RocketOutlined />,
+  Blog: <ReadOutlined />,
 };
 
 const publications = [
@@ -28,6 +29,10 @@ const publications = [
       {
         label: "Project",
         url: "https://www.tableau.com/research/publications/lexara",
+      },
+      {
+        label: "Blog",
+        url: "https://www.tableau.com/blog/tabelau-research-evaluating-llm-conversational-analytics",
       },
       {
         label: "Prototype",
@@ -54,6 +59,10 @@ const publications = [
         url: "https://www.tableau.com/research/publications/lexara-rf",
       },
       {
+        label: "Blog",
+        url: "https://www.tableau.com/blog/when-theres-no-single-right-answer-evaluating-ai-analytics-without-reference",
+      },
+      {
         label: "PDF",
         url: "https://www.tableau.com/sites/default/files/2026-09/Lexara-RF-VIS-2026.pdf",
       },
@@ -73,6 +82,10 @@ const publications = [
       {
         label: "Project",
         url: "https://www.tableau.com/research/publications/syncsense",
+      },
+      {
+        label: "Blog",
+        url: "https://www.tableau.com/blog/tableau-research-rethinking-how-data-workers-revisit-analytical-conversations",
       },
       {
         label: "PDF",

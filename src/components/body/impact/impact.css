@@ -37,6 +37,14 @@
   object-position: center;
 }
 
+/* A product's logo, just in front of the card title */
+.impact-title-logo {
+  height: 1.25em;
+  width: auto;
+  margin-right: 6px;
+  vertical-align: -0.25em;
+}
+
 .impact-description {
   font-size: 13.5px;
   color: #555;
