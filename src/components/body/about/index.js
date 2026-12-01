@@ -83,6 +83,12 @@ function About() {
           <h2 className="news-title info-name">News and Upcoming Travel</h2>
           <ul className="news-list">
             <li className="news-item">
+              <span className="news-date">05/2027</span>
+              <span className="news-text">
+                <a href="https://chi2027.acm.org/" target="_blank" rel="noreferrer">ACM CHI 2027</a> in Pittsburgh, PA to co-organize a meet-up on how AI is changing data work: <a href="https://chi-crazy-wall.github.io/" target="_blank" rel="noreferrer"><i>Crazy Wall: Mapping How AI Is Changing Data Work</i></a>
+              </span>
+            </li>
+            <li className="news-item">
               <span className="news-date">11/2026</span>
               <span className="news-text">
                 <a href="https://ieeevis.org/year/2026/info/program/papers_list/" target="_blank" rel="noreferrer">IEEE VIS 2026</a> in Boston, MA to present <a href="https://www.tableau.com/research/publications/lexara-rf" target="_blank" rel="noreferrer"><i>Lexara-RF: Reference-Free Metrics for Evaluating Conversational Visual Analytics Agents</i></a>
