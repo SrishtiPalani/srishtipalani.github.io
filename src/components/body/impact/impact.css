@@ -37,6 +37,11 @@
   object-position: center;
 }
 
+/* Demo video in the image slot; the card image is its poster */
+.impact-video {
+  background: #000;
+}
+
 /* A product's logo, just in front of the card title */
 .impact-title-logo {
   height: 1.25em;

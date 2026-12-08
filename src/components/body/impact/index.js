@@ -8,6 +8,7 @@ import chatgptPluginImg from "../../../assets/tableau-chatgpt-plugin.png";
 import tableauMark from "../../../assets/tableau-mark.png";
 import lexaraKeynoteImg from "../../../assets/lexara-keynote.jpg";
 import evalToolLogo from "../../../assets/tableau-ai-model-evaluation-tool.png";
+import evalToolDemo from "../../../assets/taimet-demo.mp4";
 
 const linkIcons = {
   link: <LinkOutlined />,
@@ -62,6 +63,8 @@ const impact = [
     image: lexaraKeynoteImg,
     imageAlt:
       "Introducing Lexara on stage at Tableau Conference 2026",
+    video: evalToolDemo,
+    videoLabel: "Demo of the Tableau AI Model Evaluation Tool",
     logo: evalToolLogo,
     links: [
       {
@@ -72,7 +75,7 @@ const impact = [
       {
         label: "Blog",
         type: "blog",
-        url: "https://www.tableau.com/blog/tabelau-research-evaluating-llm-conversational-analytics",
+        url: "https://www.tableau.com/blog/practical-guide-tableau-ai-model-evaluation-tool",
       },
       {
         label: "Tableau Conference 2026",
@@ -96,7 +99,22 @@ function Impact() {
         {impact.map((item) => (
           <Col key={item.id} xs={24} sm={12} lg={6}>
             <div className="impact-card">
-              {item.image && (
+              {item.video && (
+                <div className="impact-img-link">
+                  <div className="impact-img-wrap">
+                    <video
+                      src={item.video}
+                      poster={item.image}
+                      aria-label={item.videoLabel}
+                      className="impact-img impact-video"
+                      controls
+                      playsInline
+                      preload="none"
+                    />
+                  </div>
+                </div>
+              )}
+              {item.image && !item.video && (
                 <a
                   href={item.links[0].url}
                   target="_blank"
