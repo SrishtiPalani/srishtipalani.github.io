@@ -8,7 +8,7 @@ import chatgptPluginImg from "../../../assets/tableau-chatgpt-plugin.png";
 import tableauMark from "../../../assets/tableau-mark.png";
 import lexaraKeynoteImg from "../../../assets/lexara-keynote.jpg";
 import evalToolLogo from "../../../assets/tableau-ai-model-evaluation-tool.png";
-import evalToolDemo from "../../../assets/taimet-demo.mp4";
+import evalToolDemo from "../../../assets/taimetool-demo.mp4";
 
 const linkIcons = {
   link: <LinkOutlined />,
